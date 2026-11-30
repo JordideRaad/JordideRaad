@@ -40,7 +40,7 @@ I made this figure to explain agentic systems to biologists:
 ### Toolbox
 
 **Analysis and engineering:** Python · R · SQL (PostgreSQL, SQLite) · Git · pytest · Bash
-**Genomics:** PLINK 2 · Stacks · ddRAD and WGS workflows · population genetics, kinship and inbreeding
+**Genomics:** NGS (WGS, Nanopore, Hi-C, Omni-C, transcriptomics) · genome assembly and annotation · PLINK 2 · Stacks · ddRAD and WGS workflows · population genetics, kinship and inbreeding
 **AI systems:** Claude Code · skills and tool calling · MCP servers · evaluation design
 **Domain:** conservation breeding programmes · biobanking · genetic management
 
