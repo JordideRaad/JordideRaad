@@ -29,14 +29,6 @@ The Bash pipelines from my PhD, rebuilt as 16 tested, configurable steps: genome
 
 ---
 
-### How the building blocks of an AI system fit together
-
-I made this figure to explain agentic systems to biologists:
-
-![How the building blocks of an AI system fit together](assets/ai-system-building-blocks.png)
-
----
-
 ### Toolbox
 
 **Analysis and engineering:** Python · R · SQL (PostgreSQL, SQLite) · Git · pytest · Bash
