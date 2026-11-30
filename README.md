@@ -1,14 +1,8 @@
 ### Hi, I'm Jordi 👋
 
-**Population geneticist building reliable, evaluated AI workflows for biology and conservation.**
+**Population geneticist building reliable, evaluated genomic workflows for biology and conservation.**
 
-I've spent 8+ years in conservation genetics: genetic management of captive breeding programmes, biobanking, and the full NGS chain from DNA extraction and library prep (WGS, ddRAD, Nanopore) to analysis and management advice. I now combine that domain knowledge with data engineering and AI system design.
-
-My guiding question:
-
-> *How can AI systems perform complex biological workflows reliably, transparently and with appropriate scientific oversight?*
-
-My working principle: **code does the maths, AI checks and explains, a scientist decides.**
+I've spent 8+ years in conservation genetics: genetic management of captive breeding programmes, biobanking, and the full NGS chain from DNA extraction and library prep (WGS, ddRAD, Nanopore) to genome assembly and annotation, and analysis and management advice. I now combine that domain knowledge with data engineering and integrating AI system design.
 
 ---
 
