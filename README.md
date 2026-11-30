@@ -1,6 +1,6 @@
 ### Hi, I'm Jordi 👋
 
-**Population geneticist building reliable, evaluated genomic workflows for biology and conservation.**
+**Population geneticist and bioinformatician building reliable, evaluated genomic workflows for biology and conservation.**
 
 I've spent 8+ years in conservation genetics: genetic management of captive breeding programmes, biobanking, and the full NGS chain from DNA extraction and library prep (WGS, ddRAD, Nanopore) to genome assembly and annotation, and analysis and management advice. I now combine that domain knowledge with data engineering and integrating AI system design.
 
